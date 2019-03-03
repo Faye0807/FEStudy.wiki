@@ -8,5 +8,5 @@
 
 PS:
 - react 的 componentDidMount时，document.readyState = 'complete'
-- [Document.readyState)](https://developer.mozilla.org/zh-CN/docs/Web/API/Document/readyState)
+- [Document.readyState](https://developer.mozilla.org/zh-CN/docs/Web/API/Document/readyState)
 - [window.onload和window.document.readystate的探究](https://www.cnblogs.com/Andres/p/6255906.html)
