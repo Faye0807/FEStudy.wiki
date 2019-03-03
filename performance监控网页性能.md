@@ -9,7 +9,8 @@
 PS:
 - react 的 `componentDidMount`时，`document.readyState = 'complete' || 'interactive'`【经试验，我的项目interactive居多】
 - 事实上，在`document.readyState = 'interactive'`时候，MDN【如下链接】叫做交互，是用户可交互的时间节点:文档已经完成加载，文档已被解析，但是诸如图像，样式表和框架之类的子资源仍在加载；此时间节点又对应着 `performance.timing.domInteractive`
-- `当初始的 HTML 文档被完全加载和解析完成之后，DOMContentLoaded 事件被触发` 由此可见，理论上 `performance.timing.domInteractive === performance.timing.domContentLoadedEventStart`
+- [当初始的 HTML 文档被完全加载和解析完成之后，DOMContentLoaded 事件被触发](https://developer.mozilla.org/zh-CN/docs/Web/Events/DOMContentLoaded)
+由此可见，理论上 `performance.timing.domInteractive === performance.timing.domContentLoadedEventStart`
 - [Document.readyState](https://developer.mozilla.org/zh-CN/docs/Web/API/Document/readyState)
 - [window.onload和window.document.readystate的探究](https://www.cnblogs.com/Andres/p/6255906.html)
 
