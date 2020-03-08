@@ -1,0 +1,4 @@
+# 学习CSS解密记录
+> 结合工程 [normal-project](https://codesandbox.io/s/normal-project-dn932)
+## 1、currentColor属性
+依次从当前元素属性想父级冒泡获取color属性的值，直到取到值为止
