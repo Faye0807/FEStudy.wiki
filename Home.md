@@ -14,3 +14,4 @@ Welcome to the FEStudyFile wiki!
 - [CSSModule-&&-styled-Component](https://github.com/Faye0807/FEStudy/wiki/CSSModule-&&-styled-Component)
 - [Next](https://github.com/Faye0807/FEStudy/wiki/Next)
 - [CSS](https://github.com/Faye0807/FEStudy/wiki/Next)
+- [技术名词](https://github.com/Faye0807/FEStudy/wiki/%E6%8A%80%E6%9C%AF%E5%90%8D%E8%AF%8D)
